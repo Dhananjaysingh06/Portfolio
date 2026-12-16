@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Dhananjay Kumar Singh — AI/ML Engineer & Software Developer Portfolio
 
 A production-ready, interactive personal portfolio website built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS**, **Framer Motion**, **Three.js**, **GSAP**, and **Lucide React**.
@@ -69,3 +70,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 3. Keep the default Next.js build settings (`npm run build`).
 4. Optionally set `NEXT_PUBLIC_SITE_URL` in Vercel Environment Variables to your production domain for `sitemap.xml` and Open Graph URLs.
 5. Click **Deploy**.
+=======
+# Portfolio
+My Portfolio
+>>>>>>> b47bf581cdb00f3b3bdae45b66a7362d2840b15e
