@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="800" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="50%" stop-color="#12102c"/>
+      <stop offset="100%" stop-color="#09152b"/>
+    </linearGradient>
+    <linearGradient id="genGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg3)"/>
+  <rect x="44" y="38" width="712" height="384" rx="16" fill="#0d1329" stroke="#312e81" stroke-width="1.5"/>
+  <rect x="68" y="64" width="260" height="28" rx="8" fill="#1e1b4b"/>
+  <text x="84" y="83" fill="#c4b5fd" font-family="monospace" font-size="12">Experimental · PyTorch GAN</text>
+  <rect x="68" y="116" width="190" height="274" rx="12" fill="#0a0f22" stroke="#1e293b"/>
+  <text x="88" y="144" fill="#a5b4fc" font-family="sans-serif" font-size="12" font-weight="600">Text Latent Input</text>
+  <rect x="88" y="168" width="150" height="38" rx="8" fill="#171b38" stroke="#4338ca"/>
+  <text x="104" y="191" fill="#e2e8f0" font-family="monospace" font-size="13">"Neural Ink"</text>
+  <circle cx="116" cy="258" r="14" fill="#1e1b4b" stroke="#8b5cf6"/>
+  <circle cx="164" cy="258" r="14" fill="#1e1b4b" stroke="#3b82f6"/>
+  <circle cx="212" cy="258" r="14" fill="#1e1b4b" stroke="#06b6d4"/>
+  <circle cx="140" cy="316" r="14" fill="#1e1b4b" stroke="#8b5cf6"/>
+  <circle cx="188" cy="316" r="14" fill="#1e1b4b" stroke="#06b6d4"/>
+  <path d="M116 272 L140 302 M164 272 L140 302 M164 272 L188 302 M212 272 L188 302" stroke="#6366f1" stroke-width="1.5"/>
+  <rect x="284" y="116" width="448" height="274" rx="12" fill="#0a0f22" stroke="#4c1d95" stroke-opacity="0.65"/>
+  <text x="308" y="144" fill="#c4b5fd" font-family="sans-serif" font-size="12" font-weight="600">Synthesized Handwriting Canvas (Exploration)</text>
+  <rect x="308" y="168" width="400" height="196" rx="10" fill="#070b18" stroke="#1e293b"/>
+  <path d="M348 278 C362 232, 386 226, 392 268 C396 292, 412 292, 424 256 C434 228, 444 282, 460 278 C476 274, 488 238, 500 256 C512 274, 520 284, 538 250 C556 218, 560 282, 582 274 C600 266, 616 244, 636 264 C648 276, 660 262, 672 252" stroke="url(#genGrad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="308" y="346" fill="#64748b" font-family="monospace" font-size="11">Status: Experimental Architecture Study · PyTorch</text>
+</svg>

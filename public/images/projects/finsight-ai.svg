@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="55%" stop-color="#0b132b"/>
+      <stop offset="100%" stop-color="#091a36"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <g opacity="0.22" stroke="#3b82f6" stroke-width="1">
+    <path d="M0 90 H800 M0 180 H800 M0 270 H800 M0 360 H800"/>
+    <path d="M160 0 V460 M320 0 V460 M480 0 V460 M640 0 V460"/>
+  </g>
+  <rect x="44" y="38" width="712" height="384" rx="16" fill="#0d152a" fill-opacity="0.92" stroke="#1e3a5f" stroke-width="1.5"/>
+  <circle cx="72" cy="64" r="6" fill="#ef4444" fill-opacity="0.8"/>
+  <circle cx="94" cy="64" r="6" fill="#f59e0b" fill-opacity="0.8"/>
+  <circle cx="116" cy="64" r="6" fill="#10b981" fill-opacity="0.8"/>
+  <rect x="148" y="54" width="180" height="20" rx="6" fill="#16223e"/>
+  <text x="162" y="68" fill="#94a3b8" font-family="monospace" font-size="11">FinSight AI · Analytics</text>
+  <rect x="68" y="96" width="208" height="92" rx="12" fill="#111c36" stroke="#1d4ed8" stroke-opacity="0.45"/>
+  <text x="86" y="122" fill="#93c5fd" font-family="sans-serif" font-size="12">Expense Classifier</text>
+  <text x="86" y="150" fill="#f8fafc" font-family="sans-serif" font-size="22" font-weight="700">Scikit-learn</text>
+  <rect x="86" y="164" width="128" height="6" rx="3" fill="url(#accent)"/>
+  <rect x="296" y="96" width="208" height="92" rx="12" fill="#111c36" stroke="#06b6d4" stroke-opacity="0.45"/>
+  <text x="314" y="122" fill="#67e8f9" font-family="sans-serif" font-size="12">Backend API</text>
+  <text x="314" y="150" fill="#f8fafc" font-family="sans-serif" font-size="22" font-weight="700">FastAPI REST</text>
+  <rect x="314" y="164" width="150" height="6" rx="3" fill="#06b6d4" fill-opacity="0.7"/>
+  <rect x="524" y="96" width="208" height="92" rx="12" fill="#111c36" stroke="#8b5cf6" stroke-opacity="0.45"/>
+  <text x="542" y="122" fill="#c4b5fd" font-family="sans-serif" font-size="12">Relational Store</text>
+  <text x="542" y="150" fill="#f8fafc" font-family="sans-serif" font-size="22" font-weight="700">PostgreSQL</text>
+  <rect x="542" y="164" width="136" height="6" rx="3" fill="#8b5cf6" fill-opacity="0.75"/>
+  <rect x="68" y="208" width="436" height="190" rx="14" fill="#0b1326" stroke="#1e293b"/>
+  <text x="88" y="236" fill="#cbd5e1" font-family="sans-serif" font-size="13" font-weight="600">Spending Forecast &amp; Cashflow Trend</text>
+  <path d="M90 358 C145 330, 180 342, 230 302 C280 262, 325 292, 375 256 C415 228, 455 248, 484 226 L484 374 L90 374 Z" fill="url(#area)"/>
+  <path d="M90 358 C145 330, 180 342, 230 302 C280 262, 325 292, 375 256 C415 228, 455 248, 484 226" stroke="url(#accent)" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="230" cy="302" r="5" fill="#06b6d4"/>
+  <circle cx="375" cy="256" r="5" fill="#3b82f6"/>
+  <circle cx="484" cy="226" r="6" fill="#8b5cf6"/>
+  <rect x="524" y="208" width="208" height="190" rx="14" fill="#0b1326" stroke="#1e293b"/>
+  <text x="544" y="236" fill="#cbd5e1" font-family="sans-serif" font-size="13" font-weight="600">Category Split</text>
+  <circle cx="628" cy="308" r="52" stroke="#1e293b" stroke-width="14"/>
+  <circle cx="628" cy="308" r="52" stroke="#06b6d4" stroke-width="14" stroke-dasharray="150 327" stroke-linecap="round"/>
+  <circle cx="628" cy="308" r="52" stroke="#8b5cf6" stroke-width="14" stroke-dasharray="95 327" stroke-dashoffset="-160" stroke-linecap="round"/>
+  <text x="610" y="314" fill="#e2e8f0" font-family="monospace" font-size="14" font-weight="700">AI</text>
+</svg>
